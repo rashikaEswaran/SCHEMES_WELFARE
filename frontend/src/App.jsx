@@ -12,7 +12,7 @@ function App() {
   
   return ( 
        <BrowserRouter>
-       <Toaster position="top-center"/>
+       <Toaster position="top-"/>
        <Routes>
         <Route path="/" element={<Login/>}/>
         <Route path="/userregister" element={<Register/>}/>
