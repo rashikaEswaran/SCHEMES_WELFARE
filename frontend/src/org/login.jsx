@@ -9,6 +9,7 @@ function Login() {
   //const[password,setPassword]=useState("");
   const[formdata,setFormdata]=useState(
    {
+      name:"",
       email:"",
       password:""
 
@@ -42,8 +43,11 @@ function Login() {
       
       <div> <h1 className="bg-blue-950 text-white font-extrabold  flex justify-center items-center h-23 text-2xl">SCHEMES WELFARE</h1> </div>
        
-      <div className="rounded-2xl bg-white border-2 border-black shadow-lg  shadow-black w-60 h-67 flex items-center justify-center  absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex-col gap-4">
+      <div className="rounded-2xl bg-white border-2 border-black shadow-lg  shadow-black w-60 h-76 flex items-center justify-center  absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex-col gap-4">
         <form onSubmit={display} className="flex flex-col gap-0.5">
+         <h4>Enter Name:</h4>
+         <input type="text" placeholder="name" name="name" onChange={setdatas}/>
+         <br/>
          <h4>Enter Email:</h4>
          <input type="Email" placeholder="mail" name="email" onChange={setdatas}/>
          <br/>
