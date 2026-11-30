@@ -1,6 +1,6 @@
 function Usersetting() {
     return (  
-        <div>settings!</div>
+        <div>setting!!</div>
     );
 }
 
